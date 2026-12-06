@@ -1,6 +1,6 @@
 ---
 title: The Ship is the Destination - Our First Cruise
-category: News
+category: Destinations
 date: 2026-12-03
 summary: Our first cruise upon Crystal Symphony
 image: /img/img-7866.jpeg
