@@ -4,6 +4,7 @@ category: Hotels
 date: 2026-12-28
 summary: " The Greggs Suite at The Gotham Hotel, Newcastle"
 image: /img/img-8660.jpeg
+imageAlt: Bath tub in Greggs Suite, Gotham Hotel
 imagePosition: center 75%
 seoTitle: "Greggs Suite at Gotham Hotel, Newcastle "
 seoDescription: The Greggs Suite at The Gotham Hotel, Newcastle
