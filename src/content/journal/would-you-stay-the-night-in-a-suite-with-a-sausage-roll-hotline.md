@@ -9,7 +9,7 @@ imagePosition: center 75%
 seoTitle: "Greggs Suite at Gotham Hotel, Newcastle "
 seoDescription: The Greggs Suite at The Gotham Hotel, Newcastle
 ---
-What a funny idea and I wonder if anyone would go and stay in this room if it wasn’t for its quirkiness. At Hotel Gotham in Newcastle, the Greggs Suite has a gold  phone by the bed. From it you can phone room service and order a sausage roll to be delivered to your room on a silver platter!
+What a funny idea and I wonder if anyone would go and stay in this room if it wasn’t for its quirkiness. At Hotel Gotham in Newcastle, the brand new Greggs Suite has a gold  phone by the bed. From it you can phone room service and order a sausage roll to be delivered to your room on a silver platter!
 
 If anywhere was going to have a Greggs suite, it had to be Newcastle, which is where the bakery began. Hotel Gotham occupies the city’s former police station, and the suite is decorated in midnight blue and gold, with Art Deco furnishings, a marble bathroom and a freestanding bath.
 
